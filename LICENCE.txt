@@ -1,0 +1,16 @@
+SYS_CONFLICT_2028 - LICENCE
+Copyright 2026 tastycorn-coding (https://github.com/tastycorn-coding)
+
+The game is free. You may:
+- play it, on as many computers as you like
+- copy it and share it with others for free, unchanged and with this file
+- make and share videos, streams, pictures and reviews of it, also where they earn money from adverts, subscriptions or donations
+
+You may not:
+- sell it, rent it out, or charge for downloading or playing it
+- include it in anything that is sold
+- share a changed version, or claim that you made the game
+
+Not covered by this licence: the Unity engine parts belong to Unity Technologies and keep their own terms, and the Natural Earth and NOAA map data is in the public domain.
+
+The game comes as it is, without any warranty. As far as the law allows, the maker is not liable for any damage that comes from using it.
