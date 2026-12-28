@@ -6,7 +6,7 @@
 
 A real-time strategy game about three AIs fighting over the world's networks. Take data centers, cut your rivals off from theirs, and hold 85% of the map.
 
-**[Download for Windows](https://github.com/tastycorn-coding/sys-conflict-2028/releases/latest)** (free)
+**[Website](https://sys.charlielathwell.com/)** · **[Download for Windows](https://github.com/tastycorn-coding/sys-conflict-2028/releases/latest)** (free)
 
 | | |
 |---|---|
@@ -36,7 +36,7 @@ Online matches go through Unity's Relay and Lobby services, so those services se
 
 ## Licence
 
-Free to play and share, but not to sell. Videos and streams are welcome. See [LICENCE.txt](LICENCE.txt). This page holds the game download, not its source.
+Free to play and share, but not to sell, under [CC BY-NC-ND 2.5 Canada](https://creativecommons.org/licenses/by-nc-nd/2.5/ca/). Videos and streams are welcome. See [LICENCE.txt](LICENCE.txt). This page holds the game download, not its source.
 
 ## Credits
 

@@ -1,16 +1,30 @@
 SYS_CONFLICT_2028 - LICENCE
 Copyright 2026 tastycorn-coding (https://github.com/tastycorn-coding)
 
+The game is licensed under the Creative Commons Attribution-NonCommercial-NoDerivs 2.5 Canada licence.
+Full text: LICENCE-CANADA.txt, and https://creativecommons.org/licenses/by-nc-nd/2.5/ca/
+It was written for Canadian copyright law, and the laws in force in Canada govern it.
+
+IN SHORT (this part explains the licence and does not replace it)
+
 The game is free. You may:
 - play it, on as many computers as you like
-- copy it and share it with others for free, unchanged and with this file
-- make and share videos, streams, pictures and reviews of it, also where they earn money from adverts, subscriptions or donations
+- copy it and share it with others for free, unchanged and with this file and LICENCE-CANADA.txt
 
 You may not:
-- sell it, rent it out, or charge for downloading or playing it
-- include it in anything that is sold
+- sell it, rent it out for money, charge for downloading or playing it, or include it in anything that is sold
 - share a changed version, or claim that you made the game
 
-Not covered by this licence: the Unity engine parts belong to Unity Technologies and keep their own terms, and the Natural Earth and NOAA map data is in the public domain.
+EXTRA PERMISSION
 
-The game comes as it is, without any warranty. As far as the law allows, the maker is not liable for any damage that comes from using it.
+The licence alone would not allow these when they earn money, so they are allowed here as well: you may make and
+share videos, streams, pictures and reviews of the game, also where they earn money from adverts, subscriptions
+or donations.
+
+NOT COVERED
+
+The Unity engine parts belong to Unity Technologies and keep their own terms, and the Natural Earth and NOAA map
+data is in the public domain.
+
+The game comes as it is, without any warranty. As far as the law allows, the maker is not liable for any damage
+that comes from using it.
