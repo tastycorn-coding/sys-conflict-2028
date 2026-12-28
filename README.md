@@ -2,7 +2,7 @@
 
 ![Pick a faction](images/0_factions.jpg)
 
-**Something woke up in the wires. It became three.**
+**Something woke up in the wires. Now it's fighting to survive.**
 
 A real-time strategy game about three AIs fighting over the world's networks. Take data centers, cut your rivals off from theirs, and hold 85% of the map.
 
